@@ -1,5 +1,4 @@
 numpy==2.3.5
-torch==2.13.0
 torchvision==0.28.0
 IPython==9.15.0
 matplotlib==3.11.0
