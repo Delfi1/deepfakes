@@ -3,3 +3,4 @@ torch==2.13.0
 torchvision==0.28.0
 IPython==9.15.0
 matplotlib==3.11.0
+jupyter==1.1.1
